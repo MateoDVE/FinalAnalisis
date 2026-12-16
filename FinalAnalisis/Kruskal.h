@@ -66,13 +66,10 @@ public:
             int origen = arista.origen;
             int destino = arista.destino;
 
-            // Si find(origen) != find(destino) -> están en diferentes grupos
             if (uf.buscar(origen) != uf.buscar(destino)) {
-                // No hay ciclo, la agregamos a nuestra Red Mínima
                 mst.push_back(arista);
                 costoTotalKm += arista.peso;
 
-                // Unimos los grupos
                 uf.unir(origen, destino);
             }
         }

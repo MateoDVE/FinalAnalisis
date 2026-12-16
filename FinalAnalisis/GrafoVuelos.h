@@ -6,7 +6,6 @@
 #include <fstream>
 #include <sstream>
 #include <unordered_map>
-#include <limits> 
 #include "Aeropuerto.h"
 
 using namespace std;
@@ -184,7 +183,6 @@ public:
         return -1;
     }
 
-    // Retorna el país asignado al nodo interno (Reto 4)
     string getPais(int indiceInterno) {
         if (indiceInterno >= 0 && indiceInterno < (int)paisesNodos.size()) {
             return paisesNodos[indiceInterno];
